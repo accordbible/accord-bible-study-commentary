@@ -62,4 +62,4 @@
 
 > 本註釋懷著謙卑服事的心免費公開，並非為了取代經典紙本註釋或各家優秀譯本，而是盼望為認真研讀聖經的信徒與教導者提供透明、結構化且連結原文的研究工具。
 
-數位流通依據 **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International（CC BY-NC-SA 4.0）** 授權免費分享（請標示出處 **[Eliran Wong](https://github.com/eliranwong)** 與 `https://accordbible.org`）。**紙本出版**或商業用途請洽 <support@accordbible.org>。詳見 [`LICENSE.md`](LICENSE.md)。
+版權所有 © 2027 **[黃以樂牧師（Eliran Wong）](https://github.com/eliranwong)**。數位流通依據 **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International（CC BY-NC-SA 4.0）** 授權免費分享（請標示出處 **[Eliran Wong](https://github.com/eliranwong)** 與 `https://accordbible.org`）。**紙本出版**或商業用途請洽 <support@accordbible.org>。詳見 [`LICENSE.md`](LICENSE.md)。
